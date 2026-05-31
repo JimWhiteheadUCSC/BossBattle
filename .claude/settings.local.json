@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\Jim\\\\cmpm120-S26\\\\BossBattle\" -Recurse)",
+      "Bash(Select-Object FullName, PSIsContainer)",
+      "Bash(Format-Table -AutoSize)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\Jim\\\\cmpm120-S26\\\\BossBattle\" -Recurse -Force)",
+      "Bash(Select-Object -Property FullName, PSIsContainer)",
+      "Bash(Format-List)",
+      "PowerShell(ls \"C:\\\\Users\\\\Jim\\\\cmpm120-S26\\\\BossBattle\" | Where-Object { -not $_.PSIsContainer })"
+    ]
+  }
+}
