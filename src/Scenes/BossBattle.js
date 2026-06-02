@@ -39,7 +39,7 @@ class BossBattle extends Phaser.Scene {
         this.add.text(10, 8, 'BOSS HP', {
             fontSize: '12px', color: '#aaaacc', fontFamily: 'monospace'
         }).setDepth(10);
-        this.stateLabel = this.add.text(790, 10, 'STATE: amused', {
+        this.stateLabel = this.add.text(790, 10, 'STATE: ' + this.boss.stateMachine.getState().name, {
             fontSize: '14px', color: '#ffee00', fontFamily: 'monospace'
         }).setOrigin(1, 0).setDepth(10);
         this.add.rectangle(400, 46, 800, 1, 0x334466).setDepth(10);
